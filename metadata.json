@@ -1,0 +1,6 @@
+{
+  "name": "CI/CD Test Task Scheduler",
+  "description": "A powerful Jenkins-like test task scheduler and orchestrator featuring component-task hierarchies, group execution, real-time parallel node logging, node status management, role-based access control, and detailed test reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
